@@ -1,0 +1,16 @@
+{
+  "downloaded_at_utc": "2026-07-30T13:17:11.128753+00:00",
+  "source": "bootstrap_demo (replace via download_data.py + Massive API)",
+  "window_start": "2024-07-30",
+  "window_end": "2026-07-30",
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "TSLA",
+    "META"
+  ],
+  "n_days": 523,
+  "panel_start": "2024-07-30",
+  "panel_end": "2026-07-30"
+}
